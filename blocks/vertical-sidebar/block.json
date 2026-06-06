@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pls/vertical-sidebar",
+	"title": "PLS Vertical Sidebar Menu",
+	"category": "widgets",
+	"icon": "menu-alt",
+	"description": "Renders the PLS vertical sidebar menu (server-side).",
+	"supports": { "html": false, "multiple": false },
+	"editorScript": "file:./index.js"
+}

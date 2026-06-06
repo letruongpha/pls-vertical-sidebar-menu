@@ -1,0 +1,16 @@
+# Normalize line endings to LF in the repo, auto-convert on checkout per-OS.
+* text=auto eol=lf
+
+# Explicit text types
+*.php   text eol=lf
+*.js    text eol=lf
+*.css   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+
+# Binary / no-diff
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.svg   text eol=lf
